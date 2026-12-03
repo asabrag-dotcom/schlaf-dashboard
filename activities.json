@@ -1,6 +1,36 @@
 {
-  "stand": "2026-12-02",
+  "stand": "2026-12-03",
   "aktivitaeten": [
+    {
+      "datum": "2026-12-03",
+      "zeit": "09:51",
+      "typ": "WALKING",
+      "name": null,
+      "quelle": "google_fit",
+      "dauer_gesamt_s": 1258,
+      "dauer_aktiv_s": 1258,
+      "distanz_km": 1.581
+    },
+    {
+      "datum": "2026-12-02",
+      "zeit": "17:05",
+      "typ": "WALKING",
+      "name": null,
+      "quelle": "google_fit",
+      "dauer_gesamt_s": 668,
+      "dauer_aktiv_s": 668,
+      "distanz_km": 1.581
+    },
+    {
+      "datum": "2026-12-02",
+      "zeit": "11:55",
+      "typ": "WALKING",
+      "name": null,
+      "quelle": "google_fit",
+      "dauer_gesamt_s": 1821,
+      "dauer_aktiv_s": 1168,
+      "distanz_km": 0.505
+    },
     {
       "datum": "2026-12-01",
       "zeit": "18:19",
