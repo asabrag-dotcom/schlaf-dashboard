@@ -1,6 +1,36 @@
 {
-  "stand": "2026-12-03",
+  "stand": "2026-12-04",
   "aktivitaeten": [
+    {
+      "datum": "2026-12-04",
+      "zeit": "17:46",
+      "typ": "WALKING",
+      "name": null,
+      "quelle": "google_fit",
+      "dauer_gesamt_s": 3749,
+      "dauer_aktiv_s": 3255,
+      "distanz_km": 2.04
+    },
+    {
+      "datum": "2026-12-04",
+      "zeit": "16:16",
+      "typ": "WALKING",
+      "name": null,
+      "quelle": "google_fit",
+      "dauer_gesamt_s": 2632,
+      "dauer_aktiv_s": 2565,
+      "distanz_km": 2.788
+    },
+    {
+      "datum": "2026-12-04",
+      "zeit": "07:54",
+      "typ": "WALKING",
+      "name": null,
+      "quelle": "google_fit",
+      "dauer_gesamt_s": 3241,
+      "dauer_aktiv_s": 1716,
+      "distanz_km": 1.513
+    },
     {
       "datum": "2026-12-03",
       "zeit": "09:51",
@@ -2702,16 +2732,6 @@
       "distanz_km": 5.51
     },
     {
-      "datum": "2025-05-12",
-      "zeit": "19:34",
-      "typ": "RUNNING",
-      "name": "Krefeld Laufen",
-      "quelle": "garmin",
-      "dauer_gesamt_s": 2090,
-      "dauer_aktiv_s": 2041,
-      "distanz_km": 5.021
-    },
-    {
       "datum": "2025-05-08",
       "zeit": "22:20",
       "typ": "TRAINING",
@@ -2720,16 +2740,6 @@
       "dauer_gesamt_s": 2086,
       "dauer_aktiv_s": 836,
       "distanz_km": 0.0
-    },
-    {
-      "datum": "2025-05-07",
-      "zeit": "17:28",
-      "typ": "CYCLING",
-      "name": "Krefeld Radfahren",
-      "quelle": "garmin",
-      "dauer_gesamt_s": 698,
-      "dauer_aktiv_s": 654,
-      "distanz_km": 3.097
     },
     {
       "datum": "2025-05-07",
@@ -2750,16 +2760,6 @@
       "dauer_gesamt_s": 1210,
       "dauer_aktiv_s": 1175,
       "distanz_km": 1.397
-    },
-    {
-      "datum": "2025-04-30",
-      "zeit": "22:35",
-      "typ": "RUNNING",
-      "name": "Laufbandtraining",
-      "quelle": "garmin",
-      "dauer_gesamt_s": 2130,
-      "dauer_aktiv_s": 1998,
-      "distanz_km": 4.636
     },
     {
       "datum": "2025-04-25",
@@ -2842,16 +2842,6 @@
       "distanz_km": 5.843
     },
     {
-      "datum": "2025-04-14",
-      "zeit": "19:22",
-      "typ": "SWIMMING",
-      "name": "Schwimmbad",
-      "quelle": "garmin",
-      "dauer_gesamt_s": 3715,
-      "dauer_aktiv_s": 3369,
-      "distanz_km": 1.95
-    },
-    {
       "datum": "2025-04-08",
       "zeit": "21:36",
       "typ": "RUNNING",
@@ -2860,16 +2850,6 @@
       "dauer_gesamt_s": 3108,
       "dauer_aktiv_s": 3000,
       "distanz_km": 7.303
-    },
-    {
-      "datum": "2025-03-21",
-      "zeit": "13:28",
-      "typ": "CYCLING",
-      "name": "Krefeld Radfahren",
-      "quelle": "garmin",
-      "dauer_gesamt_s": 1772,
-      "dauer_aktiv_s": 1344,
-      "distanz_km": 5.31
     }
   ]
 }
