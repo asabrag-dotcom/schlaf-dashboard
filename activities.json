@@ -1,6 +1,36 @@
 {
-  "stand": "2026-12-04",
+  "stand": "2026-12-05",
   "aktivitaeten": [
+    {
+      "datum": "2026-12-05",
+      "zeit": "19:10",
+      "typ": "WALKING",
+      "name": null,
+      "quelle": "google_fit",
+      "dauer_gesamt_s": 1454,
+      "dauer_aktiv_s": 1200,
+      "distanz_km": 1.267
+    },
+    {
+      "datum": "2026-12-05",
+      "zeit": "15:43",
+      "typ": "WALKING",
+      "name": null,
+      "quelle": "google_fit",
+      "dauer_gesamt_s": 1243,
+      "dauer_aktiv_s": 957,
+      "distanz_km": 0.706
+    },
+    {
+      "datum": "2026-12-05",
+      "zeit": "11:26",
+      "typ": "WALKING",
+      "name": null,
+      "quelle": "google_fit",
+      "dauer_gesamt_s": 5453,
+      "dauer_aktiv_s": 3758,
+      "distanz_km": 2.075
+    },
     {
       "datum": "2026-12-04",
       "zeit": "17:46",
@@ -2542,16 +2572,6 @@
       "distanz_km": 8.277
     },
     {
-      "datum": "2025-07-12",
-      "zeit": "09:41",
-      "typ": "HIKING",
-      "name": "Ellmau Wandern",
-      "quelle": "garmin",
-      "dauer_gesamt_s": 25418,
-      "dauer_aktiv_s": 15297,
-      "distanz_km": 13.687
-    },
-    {
       "datum": "2025-07-10",
       "zeit": "00:10",
       "typ": "TRAINING",
@@ -2662,16 +2682,6 @@
       "distanz_km": 0.0
     },
     {
-      "datum": "2025-05-21",
-      "zeit": "21:42",
-      "typ": "RUNNING",
-      "name": "Laufbandtraining",
-      "quelle": "garmin",
-      "dauer_gesamt_s": 1927,
-      "dauer_aktiv_s": 1872,
-      "distanz_km": 5.482
-    },
-    {
       "datum": "2025-05-19",
       "zeit": "22:33",
       "typ": "TRAINING",
@@ -2710,16 +2720,6 @@
       "dauer_gesamt_s": 1895,
       "dauer_aktiv_s": 979,
       "distanz_km": 0.0
-    },
-    {
-      "datum": "2025-05-15",
-      "zeit": "21:39",
-      "typ": "RUNNING",
-      "name": "Laufbandtraining",
-      "quelle": "garmin",
-      "dauer_gesamt_s": 2348,
-      "dauer_aktiv_s": 2299,
-      "distanz_km": 5.402
     },
     {
       "datum": "2025-05-13",
