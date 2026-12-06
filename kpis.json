@@ -1,19 +1,29 @@
 {
-  "stand": "2026-12-05 21:38",
+  "stand": "2026-12-06 21:38",
   "schlaf": {
-    "datum": "2026-12-04",
+    "datum": "2026-12-06",
     "bewertung": "Mittel",
-    "dauer_min": 297,
-    "effizienz_pct": 95.2,
-    "tief_min": 58,
-    "tief_pct": 19.5,
-    "rem_min": 12,
-    "rem_pct": 4.0,
-    "wach_episoden": 1,
-    "spo2_avg": 91.3,
-    "spo2_min": 81.0,
-    "ruhepuls": 56,
+    "dauer_min": 388,
+    "effizienz_pct": 98.0,
+    "tief_min": 108,
+    "tief_pct": 27.8,
+    "rem_min": 83,
+    "rem_pct": 21.4,
+    "wach_episoden": 2,
+    "spo2_avg": 93.0,
+    "spo2_min": 82.0,
+    "ruhepuls": 55,
     "naechte_14": [
+      {
+        "datum": "2026-12-06",
+        "dauer_min": 388,
+        "tief_pct": 27.8,
+        "rem_pct": 21.4,
+        "effizienz_pct": 98.0,
+        "spo2_avg": 93.0,
+        "spo2_min": 82.0,
+        "ruhepuls": 55
+      },
       {
         "datum": "2026-12-04",
         "dauer_min": 297,
@@ -143,21 +153,11 @@
         "spo2_avg": 93.0,
         "spo2_min": 80.0,
         "ruhepuls": 63
-      },
-      {
-        "datum": "2026-11-21",
-        "dauer_min": 289,
-        "tief_pct": 19.7,
-        "rem_pct": 21.5,
-        "effizienz_pct": 88.4,
-        "spo2_avg": 96.3,
-        "spo2_min": 89.0,
-        "ruhepuls": 55
       }
     ],
     "gesamt": {
-      "naechte": 321,
-      "zeitraum": "2025-02-20 bis 2026-12-04",
+      "naechte": 322,
+      "zeitraum": "2025-02-20 bis 2026-12-06",
       "eff_avg_pct": 94.4,
       "tief_avg_min": 81,
       "rem_avg_min": 77,
