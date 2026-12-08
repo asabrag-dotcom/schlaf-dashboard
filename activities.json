@@ -2,6 +2,16 @@
   "stand": "2026-12-08",
   "aktivitaeten": [
     {
+      "datum": "2026-12-08",
+      "zeit": "16:15",
+      "typ": "WALKING",
+      "name": null,
+      "quelle": "google_fit",
+      "dauer_gesamt_s": 2582,
+      "dauer_aktiv_s": 1352,
+      "distanz_km": 1.195
+    },
+    {
       "datum": "2026-12-05",
       "zeit": "19:10",
       "typ": "WALKING",
