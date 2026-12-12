@@ -1,6 +1,26 @@
 {
-  "stand": "2026-12-11",
+  "stand": "2026-12-12",
   "aktivitaeten": [
+    {
+      "datum": "2026-12-11",
+      "zeit": "19:08",
+      "typ": "WALKING",
+      "name": null,
+      "quelle": "google_fit",
+      "dauer_gesamt_s": 1811,
+      "dauer_aktiv_s": 1189,
+      "distanz_km": 1.25
+    },
+    {
+      "datum": "2026-12-11",
+      "zeit": "12:12",
+      "typ": "WALKING",
+      "name": null,
+      "quelle": "google_fit",
+      "dauer_gesamt_s": 666,
+      "dauer_aktiv_s": 666,
+      "distanz_km": 1.03
+    },
     {
       "datum": "2026-12-09",
       "zeit": "20:11",
@@ -2662,16 +2682,6 @@
       "distanz_km": 0.0
     },
     {
-      "datum": "2025-06-09",
-      "zeit": "16:26",
-      "typ": "HIKING",
-      "name": "Meerbusch Wandern",
-      "quelle": "garmin",
-      "dauer_gesamt_s": 3342,
-      "dauer_aktiv_s": 2708,
-      "distanz_km": 3.678
-    },
-    {
       "datum": "2025-06-03",
       "zeit": "18:29",
       "typ": "RUNNING",
@@ -2740,16 +2750,6 @@
       "dauer_gesamt_s": 1895,
       "dauer_aktiv_s": 979,
       "distanz_km": 0.0
-    },
-    {
-      "datum": "2025-05-13",
-      "zeit": "20:02",
-      "typ": "RUNNING",
-      "name": "Krefeld - Basis",
-      "quelle": "garmin",
-      "dauer_gesamt_s": 2524,
-      "dauer_aktiv_s": 2449,
-      "distanz_km": 5.51
     },
     {
       "datum": "2025-05-08",

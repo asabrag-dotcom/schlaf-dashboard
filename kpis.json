@@ -1,19 +1,29 @@
 {
-  "stand": "2026-12-11 03:41",
+  "stand": "2026-12-12 03:33",
   "schlaf": {
-    "datum": "2026-12-10",
+    "datum": "2026-12-11",
     "bewertung": "Mittel",
-    "dauer_min": 390,
-    "effizienz_pct": 96.1,
-    "tief_min": 49,
-    "tief_pct": 12.6,
-    "rem_min": 79,
-    "rem_pct": 20.3,
-    "wach_episoden": 2,
-    "spo2_avg": 93.1,
-    "spo2_min": 82.0,
-    "ruhepuls": 56,
+    "dauer_min": 382,
+    "effizienz_pct": 86.2,
+    "tief_min": 58,
+    "tief_pct": 15.2,
+    "rem_min": 36,
+    "rem_pct": 9.4,
+    "wach_episoden": 6,
+    "spo2_avg": 95.1,
+    "spo2_min": 89.0,
+    "ruhepuls": 57,
     "naechte_14": [
+      {
+        "datum": "2026-12-11",
+        "dauer_min": 382,
+        "tief_pct": 15.2,
+        "rem_pct": 9.4,
+        "effizienz_pct": 86.2,
+        "spo2_avg": 95.1,
+        "spo2_min": 89.0,
+        "ruhepuls": 57
+      },
       {
         "datum": "2026-12-10",
         "dauer_min": 390,
@@ -143,22 +153,12 @@
         "spo2_avg": 95.1,
         "spo2_min": 90.0,
         "ruhepuls": 57
-      },
-      {
-        "datum": "2026-11-26",
-        "dauer_min": 246,
-        "tief_pct": 23.6,
-        "rem_pct": 30.1,
-        "effizienz_pct": 97.2,
-        "spo2_avg": 95.9,
-        "spo2_min": 91.0,
-        "ruhepuls": 56
       }
     ],
     "gesamt": {
-      "naechte": 326,
-      "zeitraum": "2025-02-20 bis 2026-12-10",
-      "eff_avg_pct": 94.5,
+      "naechte": 327,
+      "zeitraum": "2025-02-20 bis 2026-12-11",
+      "eff_avg_pct": 94.4,
       "tief_avg_min": 81,
       "rem_avg_min": 78,
       "ruhepuls_avg": 56.6,
@@ -169,19 +169,26 @@
     }
   },
   "gewicht": {
-    "datum": "2026-11-25",
-    "kg": 87.9,
-    "bmi": 26.5,
+    "datum": "2026-12-11",
+    "kg": 88.0,
+    "bmi": 26.6,
     "bmi_klasse": "Übergewicht",
     "groesse_cm": 182,
     "ziel_kg": 85.0,
-    "rest_kg": 2.9,
+    "rest_kg": 3.0,
     "kreatin_abzug": 1.5,
-    "trend_30_kg": 0.24,
-    "vs_7t": -0.3,
-    "vs_30t": 1.0,
-    "vs_90t": -0.1,
+    "trend_30_kg": -0.49,
+    "vs_7t": null,
+    "vs_30t": -0.2,
+    "vs_90t": -0.5,
     "messungen": [
+      {
+        "datum": "2026-12-11",
+        "kg": 88.0,
+        "bmi": 26.6,
+        "avg7": 88.0,
+        "ohne_kreatin": 86.5
+      },
       {
         "datum": "2026-11-25",
         "kg": 87.9,
@@ -314,13 +321,6 @@
         "bmi": 26.7,
         "avg7": 88.0,
         "ohne_kreatin": 87.0
-      },
-      {
-        "datum": "2026-08-24",
-        "kg": 88.0,
-        "bmi": 26.6,
-        "avg7": 87.8,
-        "ohne_kreatin": 86.5
       }
     ]
   }
