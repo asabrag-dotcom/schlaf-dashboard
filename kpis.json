@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-16 20:21",
+  "stand": "2026-12-17 16:51",
   "schlaf": {
     "datum": "2026-12-16",
     "bewertung": "Mittel",
@@ -159,8 +159,8 @@
       "naechte": 329,
       "zeitraum": "2025-02-20 bis 2026-12-16",
       "eff_avg_pct": 94.5,
-      "tief_avg_min": 80,
-      "rem_avg_min": 78,
+      "tief_avg_min": 81,
+      "rem_avg_min": 77,
       "ruhepuls_avg": 56.6,
       "spo2_avg": 93.0,
       "beste_rem_min": 164,
