@@ -1,6 +1,86 @@
 {
-  "stand": "2026-12-17",
+  "stand": "2026-12-21",
   "aktivitaeten": [
+    {
+      "datum": "2026-12-21",
+      "zeit": "17:31",
+      "typ": "WALKING",
+      "name": null,
+      "quelle": "google_fit",
+      "dauer_gesamt_s": 2089,
+      "dauer_aktiv_s": 2089,
+      "distanz_km": 1.185
+    },
+    {
+      "datum": "2026-12-20",
+      "zeit": "15:22",
+      "typ": "HIKING",
+      "name": "Meerbusch Wandern",
+      "quelle": "garmin",
+      "dauer_gesamt_s": 4850,
+      "dauer_aktiv_s": 4850,
+      "distanz_km": 4.788
+    },
+    {
+      "datum": "2026-12-20",
+      "zeit": "14:24",
+      "typ": "WALKING",
+      "name": null,
+      "quelle": "google_fit",
+      "dauer_gesamt_s": 7181,
+      "dauer_aktiv_s": 5955,
+      "distanz_km": 8.476
+    },
+    {
+      "datum": "2026-12-19",
+      "zeit": "20:07",
+      "typ": "WALKING",
+      "name": null,
+      "quelle": "google_fit",
+      "dauer_gesamt_s": 1438,
+      "dauer_aktiv_s": 1438,
+      "distanz_km": 0.992
+    },
+    {
+      "datum": "2026-12-19",
+      "zeit": "16:58",
+      "typ": "WALKING",
+      "name": null,
+      "quelle": "google_fit",
+      "dauer_gesamt_s": 2400,
+      "dauer_aktiv_s": 1523,
+      "distanz_km": 1.918
+    },
+    {
+      "datum": "2026-12-19",
+      "zeit": "13:21",
+      "typ": "WALKING",
+      "name": null,
+      "quelle": "google_fit",
+      "dauer_gesamt_s": 2113,
+      "dauer_aktiv_s": 2100,
+      "distanz_km": 0.856
+    },
+    {
+      "datum": "2026-12-18",
+      "zeit": "18:19",
+      "typ": "WALKING",
+      "name": null,
+      "quelle": "google_fit",
+      "dauer_gesamt_s": 3404,
+      "dauer_aktiv_s": 1960,
+      "distanz_km": 2.459
+    },
+    {
+      "datum": "2026-12-18",
+      "zeit": "16:51",
+      "typ": "WALKING",
+      "name": null,
+      "quelle": "google_fit",
+      "dauer_gesamt_s": 3844,
+      "dauer_aktiv_s": 3067,
+      "distanz_km": 1.314
+    },
     {
       "datum": "2026-12-17",
       "zeit": "15:15",
@@ -644,22 +724,22 @@
     {
       "datum": "2026-10-18",
       "zeit": "16:00",
-      "typ": "HIKING",
-      "name": null,
-      "quelle": "garmin",
-      "dauer_gesamt_s": 4506,
-      "dauer_aktiv_s": 4506,
-      "distanz_km": 9.284
-    },
-    {
-      "datum": "2026-10-18",
-      "zeit": "16:00",
       "typ": "WALKING",
       "name": null,
       "quelle": "google_fit",
       "dauer_gesamt_s": 4425,
       "dauer_aktiv_s": 3883,
       "distanz_km": 9.353
+    },
+    {
+      "datum": "2026-10-18",
+      "zeit": "16:00",
+      "typ": "HIKING",
+      "name": null,
+      "quelle": "garmin",
+      "dauer_gesamt_s": 4506,
+      "dauer_aktiv_s": 4506,
+      "distanz_km": 9.284
     },
     {
       "datum": "2026-10-15",
@@ -1354,22 +1434,22 @@
     {
       "datum": "2026-08-16",
       "zeit": "11:33",
-      "typ": "HIKING",
-      "name": "Tires Wandern",
-      "quelle": "garmin",
-      "dauer_gesamt_s": 12811,
-      "dauer_aktiv_s": 9228,
-      "distanz_km": 8.197
-    },
-    {
-      "datum": "2026-08-16",
-      "zeit": "11:33",
       "typ": "WALKING",
       "name": null,
       "quelle": "google_fit",
       "dauer_gesamt_s": 4705,
       "dauer_aktiv_s": 4705,
       "distanz_km": 5.007
+    },
+    {
+      "datum": "2026-08-16",
+      "zeit": "11:33",
+      "typ": "HIKING",
+      "name": "Tires Wandern",
+      "quelle": "garmin",
+      "dauer_gesamt_s": 12811,
+      "dauer_aktiv_s": 9228,
+      "distanz_km": 8.197
     },
     {
       "datum": "2026-08-15",
@@ -1764,8 +1844,8 @@
     {
       "datum": "2026-05-10",
       "zeit": "17:46",
-      "typ": "GENERIC",
-      "name": "Krefeld Trampolin",
+      "typ": "TRAINING",
+      "name": null,
       "quelle": "garmin",
       "dauer_gesamt_s": 1342,
       "dauer_aktiv_s": 1342,
@@ -1774,8 +1854,8 @@
     {
       "datum": "2026-05-10",
       "zeit": "17:46",
-      "typ": "TRAINING",
-      "name": null,
+      "typ": "GENERIC",
+      "name": "Krefeld Trampolin",
       "quelle": "garmin",
       "dauer_gesamt_s": 1342,
       "dauer_aktiv_s": 1342,
@@ -2722,16 +2802,6 @@
       "distanz_km": 0.0
     },
     {
-      "datum": "2025-06-20",
-      "zeit": "19:56",
-      "typ": "HIKING",
-      "name": "Zandvoort Wandern",
-      "quelle": "garmin",
-      "dauer_gesamt_s": 1856,
-      "dauer_aktiv_s": 1856,
-      "distanz_km": 1.866
-    },
-    {
       "datum": "2025-06-11",
       "zeit": "21:50",
       "typ": "RUNNING",
@@ -2802,16 +2872,6 @@
       "distanz_km": 0.0
     },
     {
-      "datum": "2025-05-08",
-      "zeit": "22:20",
-      "typ": "TRAINING",
-      "name": "Krafttraining",
-      "quelle": "garmin",
-      "dauer_gesamt_s": 2086,
-      "dauer_aktiv_s": 836,
-      "distanz_km": 0.0
-    },
-    {
       "datum": "2025-05-05",
       "zeit": "13:26",
       "typ": "HIKING",
@@ -2843,16 +2903,6 @@
     },
     {
       "datum": "2025-04-23",
-      "zeit": "17:45",
-      "typ": "HIKING",
-      "name": "Krefeld Wandern",
-      "quelle": "garmin",
-      "dauer_gesamt_s": 2935,
-      "dauer_aktiv_s": 2935,
-      "distanz_km": 3.099
-    },
-    {
-      "datum": "2025-04-23",
       "zeit": "09:01",
       "typ": "HIKING",
       "name": "Krefeld Wandern",
@@ -2860,16 +2910,6 @@
       "dauer_gesamt_s": 2133,
       "dauer_aktiv_s": 2077,
       "distanz_km": 2.984
-    },
-    {
-      "datum": "2025-04-22",
-      "zeit": "21:58",
-      "typ": "TRAINING",
-      "name": "Krafttraining",
-      "quelle": "garmin",
-      "dauer_gesamt_s": 781,
-      "dauer_aktiv_s": 186,
-      "distanz_km": 0.0
     },
     {
       "datum": "2025-04-17",
@@ -2890,16 +2930,6 @@
       "dauer_gesamt_s": 2392,
       "dauer_aktiv_s": 2201,
       "distanz_km": 5.843
-    },
-    {
-      "datum": "2025-04-08",
-      "zeit": "21:36",
-      "typ": "RUNNING",
-      "name": "Laufbandtraining",
-      "quelle": "garmin",
-      "dauer_gesamt_s": 3108,
-      "dauer_aktiv_s": 3000,
-      "distanz_km": 7.303
     }
   ]
 }
