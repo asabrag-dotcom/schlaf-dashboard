@@ -1,19 +1,29 @@
 {
-  "stand": "2026-12-21 20:13",
+  "stand": "2026-12-22 17:57",
   "schlaf": {
-    "datum": "2026-12-21",
+    "datum": "2026-12-22",
     "bewertung": "Mittel",
-    "dauer_min": 374,
-    "effizienz_pct": 99.2,
-    "tief_min": 116,
-    "tief_pct": 31.0,
-    "rem_min": 99,
-    "rem_pct": 26.5,
-    "wach_episoden": 2,
-    "spo2_avg": 90.7,
-    "spo2_min": 77.0,
-    "ruhepuls": 55,
+    "dauer_min": 425,
+    "effizienz_pct": 99.5,
+    "tief_min": 60,
+    "tief_pct": 14.1,
+    "rem_min": 101,
+    "rem_pct": 23.8,
+    "wach_episoden": 1,
+    "spo2_avg": 93.0,
+    "spo2_min": 84.0,
+    "ruhepuls": 54,
     "naechte_14": [
+      {
+        "datum": "2026-12-22",
+        "dauer_min": 425,
+        "tief_pct": 14.1,
+        "rem_pct": 23.8,
+        "effizienz_pct": 99.5,
+        "spo2_avg": 93.0,
+        "spo2_min": 84.0,
+        "ruhepuls": 54
+      },
       {
         "datum": "2026-12-21",
         "dauer_min": 374,
@@ -22,7 +32,7 @@
         "effizienz_pct": 99.2,
         "spo2_avg": 90.7,
         "spo2_min": 77.0,
-        "ruhepuls": 55
+        "ruhepuls": 56
       },
       {
         "datum": "2026-12-16",
@@ -143,21 +153,11 @@
         "spo2_avg": 95.1,
         "spo2_min": 87.0,
         "ruhepuls": 53
-      },
-      {
-        "datum": "2026-11-30",
-        "dauer_min": 571,
-        "tief_pct": 16.1,
-        "rem_pct": 20.3,
-        "effizienz_pct": 96.1,
-        "spo2_avg": 95.8,
-        "spo2_min": 94.0,
-        "ruhepuls": 56
       }
     ],
     "gesamt": {
-      "naechte": 330,
-      "zeitraum": "2025-02-20 bis 2026-12-21",
+      "naechte": 331,
+      "zeitraum": "2025-02-20 bis 2026-12-22",
       "eff_avg_pct": 94.5,
       "tief_avg_min": 81,
       "rem_avg_min": 78,
@@ -169,19 +169,26 @@
     }
   },
   "gewicht": {
-    "datum": "2026-12-11",
-    "kg": 88.0,
-    "bmi": 26.6,
+    "datum": "2026-12-22",
+    "kg": 88.6,
+    "bmi": 26.7,
     "bmi_klasse": "Übergewicht",
     "groesse_cm": 182,
     "ziel_kg": 85.0,
-    "rest_kg": 3.0,
+    "rest_kg": 3.6,
     "kreatin_abzug": 1.5,
-    "trend_30_kg": -0.49,
+    "trend_30_kg": 0.74,
     "vs_7t": null,
-    "vs_30t": -0.2,
+    "vs_30t": 0.5,
     "vs_90t": -0.5,
     "messungen": [
+      {
+        "datum": "2026-12-22",
+        "kg": 88.6,
+        "bmi": 26.7,
+        "avg7": 88.2,
+        "ohne_kreatin": 87.1
+      },
       {
         "datum": "2026-12-11",
         "kg": 88.0,
@@ -314,13 +321,6 @@
         "bmi": 26.9,
         "avg7": 88.2,
         "ohne_kreatin": 87.6
-      },
-      {
-        "datum": "2026-09-14",
-        "kg": 88.5,
-        "bmi": 26.7,
-        "avg7": 88.0,
-        "ohne_kreatin": 87.0
       }
     ]
   }
