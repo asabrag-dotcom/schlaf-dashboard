@@ -1,6 +1,16 @@
 {
-  "stand": "2026-12-22",
+  "stand": "2026-12-23",
   "aktivitaeten": [
+    {
+      "datum": "2026-12-23",
+      "zeit": "15:10",
+      "typ": "WALKING",
+      "name": null,
+      "quelle": "google_fit",
+      "dauer_gesamt_s": 696,
+      "dauer_aktiv_s": 696,
+      "distanz_km": 0.862
+    },
     {
       "datum": "2026-12-22",
       "zeit": "17:35",
@@ -734,22 +744,22 @@
     {
       "datum": "2026-10-18",
       "zeit": "16:00",
-      "typ": "WALKING",
-      "name": null,
-      "quelle": "google_fit",
-      "dauer_gesamt_s": 4425,
-      "dauer_aktiv_s": 3883,
-      "distanz_km": 9.353
-    },
-    {
-      "datum": "2026-10-18",
-      "zeit": "16:00",
       "typ": "HIKING",
       "name": null,
       "quelle": "garmin",
       "dauer_gesamt_s": 4506,
       "dauer_aktiv_s": 4506,
       "distanz_km": 9.284
+    },
+    {
+      "datum": "2026-10-18",
+      "zeit": "16:00",
+      "typ": "WALKING",
+      "name": null,
+      "quelle": "google_fit",
+      "dauer_gesamt_s": 4425,
+      "dauer_aktiv_s": 3883,
+      "distanz_km": 9.353
     },
     {
       "datum": "2026-10-15",
@@ -1814,8 +1824,8 @@
     {
       "datum": "2026-05-16",
       "zeit": "17:09",
-      "typ": "TRAINING",
-      "name": null,
+      "typ": "FITNESS_EQUIPMENT",
+      "name": "Pilates",
       "quelle": "garmin",
       "dauer_gesamt_s": 2901,
       "dauer_aktiv_s": 2901,
@@ -1824,8 +1834,8 @@
     {
       "datum": "2026-05-16",
       "zeit": "17:09",
-      "typ": "FITNESS_EQUIPMENT",
-      "name": "Pilates",
+      "typ": "TRAINING",
+      "name": null,
       "quelle": "garmin",
       "dauer_gesamt_s": 2901,
       "dauer_aktiv_s": 2901,
@@ -2880,16 +2890,6 @@
       "dauer_gesamt_s": 1895,
       "dauer_aktiv_s": 979,
       "distanz_km": 0.0
-    },
-    {
-      "datum": "2025-04-25",
-      "zeit": "18:54",
-      "typ": "RUNNING",
-      "name": "Krefeld Laufen",
-      "quelle": "garmin",
-      "dauer_gesamt_s": 2162,
-      "dauer_aktiv_s": 1966,
-      "distanz_km": 5.003
     },
     {
       "datum": "2025-04-23",
