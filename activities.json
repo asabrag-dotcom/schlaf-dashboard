@@ -1,6 +1,46 @@
 {
-  "stand": "2026-12-23",
+  "stand": "2026-12-24",
   "aktivitaeten": [
+    {
+      "datum": "2026-12-24",
+      "zeit": "14:44",
+      "typ": "WALKING",
+      "name": null,
+      "quelle": "google_fit",
+      "dauer_gesamt_s": 2181,
+      "dauer_aktiv_s": 2127,
+      "distanz_km": 1.15
+    },
+    {
+      "datum": "2026-12-24",
+      "zeit": "13:33",
+      "typ": "WALKING",
+      "name": null,
+      "quelle": "google_fit",
+      "dauer_gesamt_s": 952,
+      "dauer_aktiv_s": 952,
+      "distanz_km": 1.291
+    },
+    {
+      "datum": "2026-12-24",
+      "zeit": "10:46",
+      "typ": "WALKING",
+      "name": null,
+      "quelle": "google_fit",
+      "dauer_gesamt_s": 2506,
+      "dauer_aktiv_s": 2001,
+      "distanz_km": 3.482
+    },
+    {
+      "datum": "2026-12-23",
+      "zeit": "22:58",
+      "typ": "WALKING",
+      "name": null,
+      "quelle": "google_fit",
+      "dauer_gesamt_s": 3124,
+      "dauer_aktiv_s": 2331,
+      "distanz_km": 3.683
+    },
     {
       "datum": "2026-12-23",
       "zeit": "15:10",
@@ -744,22 +784,22 @@
     {
       "datum": "2026-10-18",
       "zeit": "16:00",
-      "typ": "HIKING",
-      "name": null,
-      "quelle": "garmin",
-      "dauer_gesamt_s": 4506,
-      "dauer_aktiv_s": 4506,
-      "distanz_km": 9.284
-    },
-    {
-      "datum": "2026-10-18",
-      "zeit": "16:00",
       "typ": "WALKING",
       "name": null,
       "quelle": "google_fit",
       "dauer_gesamt_s": 4425,
       "dauer_aktiv_s": 3883,
       "distanz_km": 9.353
+    },
+    {
+      "datum": "2026-10-18",
+      "zeit": "16:00",
+      "typ": "HIKING",
+      "name": null,
+      "quelle": "garmin",
+      "dauer_gesamt_s": 4506,
+      "dauer_aktiv_s": 4506,
+      "distanz_km": 9.284
     },
     {
       "datum": "2026-10-15",
@@ -1824,8 +1864,8 @@
     {
       "datum": "2026-05-16",
       "zeit": "17:09",
-      "typ": "FITNESS_EQUIPMENT",
-      "name": "Pilates",
+      "typ": "TRAINING",
+      "name": null,
       "quelle": "garmin",
       "dauer_gesamt_s": 2901,
       "dauer_aktiv_s": 2901,
@@ -1834,8 +1874,8 @@
     {
       "datum": "2026-05-16",
       "zeit": "17:09",
-      "typ": "TRAINING",
-      "name": null,
+      "typ": "FITNESS_EQUIPMENT",
+      "name": "Pilates",
       "quelle": "garmin",
       "dauer_gesamt_s": 2901,
       "dauer_aktiv_s": 2901,
@@ -2832,16 +2872,6 @@
       "distanz_km": 1.605
     },
     {
-      "datum": "2025-06-11",
-      "zeit": "21:34",
-      "typ": "RUNNING",
-      "name": "Laufbandtraining",
-      "quelle": "garmin",
-      "dauer_gesamt_s": 922,
-      "dauer_aktiv_s": 922,
-      "distanz_km": 0.0
-    },
-    {
       "datum": "2025-06-03",
       "zeit": "18:29",
       "typ": "RUNNING",
@@ -2872,16 +2902,6 @@
       "distanz_km": 0.0
     },
     {
-      "datum": "2025-05-17",
-      "zeit": "16:49",
-      "typ": "HIKING",
-      "name": "Krefeld Wandern",
-      "quelle": "garmin",
-      "dauer_gesamt_s": 10762,
-      "dauer_aktiv_s": 10235,
-      "distanz_km": 9.399
-    },
-    {
       "datum": "2025-05-15",
       "zeit": "22:25",
       "typ": "TRAINING",
@@ -2889,16 +2909,6 @@
       "quelle": "garmin",
       "dauer_gesamt_s": 1895,
       "dauer_aktiv_s": 979,
-      "distanz_km": 0.0
-    },
-    {
-      "datum": "2025-04-23",
-      "zeit": "22:01",
-      "typ": "TRAINING",
-      "name": "Krafttraining",
-      "quelle": "garmin",
-      "dauer_gesamt_s": 1850,
-      "dauer_aktiv_s": 862,
       "distanz_km": 0.0
     },
     {
@@ -2920,16 +2930,6 @@
       "dauer_gesamt_s": 1011,
       "dauer_aktiv_s": 254,
       "distanz_km": 0.0
-    },
-    {
-      "datum": "2025-04-17",
-      "zeit": "22:22",
-      "typ": "RUNNING",
-      "name": "Laufbandtraining",
-      "quelle": "garmin",
-      "dauer_gesamt_s": 2392,
-      "dauer_aktiv_s": 2201,
-      "distanz_km": 5.843
     }
   ]
 }
