@@ -1,6 +1,26 @@
 {
-  "stand": "2026-12-24",
+  "stand": "2026-12-25",
   "aktivitaeten": [
+    {
+      "datum": "2026-12-25",
+      "zeit": "10:54",
+      "typ": "WALKING",
+      "name": null,
+      "quelle": "google_fit",
+      "dauer_gesamt_s": 3966,
+      "dauer_aktiv_s": 3624,
+      "distanz_km": 7.537
+    },
+    {
+      "datum": "2026-12-25",
+      "zeit": "10:01",
+      "typ": "WALKING",
+      "name": null,
+      "quelle": "google_fit",
+      "dauer_gesamt_s": 1739,
+      "dauer_aktiv_s": 861,
+      "distanz_km": 0.845
+    },
     {
       "datum": "2026-12-24",
       "zeit": "14:44",
@@ -2880,36 +2900,6 @@
       "dauer_gesamt_s": 2143,
       "dauer_aktiv_s": 2059,
       "distanz_km": 5.011
-    },
-    {
-      "datum": "2025-05-21",
-      "zeit": "22:21",
-      "typ": "TRAINING",
-      "name": "Krafttraining",
-      "quelle": "garmin",
-      "dauer_gesamt_s": 1050,
-      "dauer_aktiv_s": 578,
-      "distanz_km": 0.0
-    },
-    {
-      "datum": "2025-05-19",
-      "zeit": "22:33",
-      "typ": "TRAINING",
-      "name": "Krafttraining",
-      "quelle": "garmin",
-      "dauer_gesamt_s": 419,
-      "dauer_aktiv_s": 237,
-      "distanz_km": 0.0
-    },
-    {
-      "datum": "2025-05-15",
-      "zeit": "22:25",
-      "typ": "TRAINING",
-      "name": "Krafttraining",
-      "quelle": "garmin",
-      "dauer_gesamt_s": 1895,
-      "dauer_aktiv_s": 979,
-      "distanz_km": 0.0
     },
     {
       "datum": "2025-04-23",

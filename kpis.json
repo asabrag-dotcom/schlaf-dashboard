@@ -1,19 +1,29 @@
 {
-  "stand": "2026-12-24 17:36",
+  "stand": "2026-12-25 17:37",
   "schlaf": {
-    "datum": "2026-12-24",
-    "bewertung": "Mittel",
-    "dauer_min": 420,
-    "effizienz_pct": 97.2,
-    "tief_min": 79,
-    "tief_pct": 18.8,
-    "rem_min": 75,
-    "rem_pct": 17.9,
-    "wach_episoden": 3,
-    "spo2_avg": 92.7,
-    "spo2_min": 76.0,
-    "ruhepuls": 58,
+    "datum": "2026-12-25",
+    "bewertung": "Schlecht",
+    "dauer_min": 402,
+    "effizienz_pct": 98.5,
+    "tief_min": 59,
+    "tief_pct": 14.7,
+    "rem_min": 41,
+    "rem_pct": 10.2,
+    "wach_episoden": 2,
+    "spo2_avg": 91.8,
+    "spo2_min": 83.0,
+    "ruhepuls": 74,
     "naechte_14": [
+      {
+        "datum": "2026-12-25",
+        "dauer_min": 402,
+        "tief_pct": 14.7,
+        "rem_pct": 10.2,
+        "effizienz_pct": 98.5,
+        "spo2_avg": 91.8,
+        "spo2_min": 83.0,
+        "ruhepuls": 74
+      },
       {
         "datum": "2026-12-24",
         "dauer_min": 420,
@@ -22,7 +32,7 @@
         "effizienz_pct": 97.2,
         "spo2_avg": 92.7,
         "spo2_min": 76.0,
-        "ruhepuls": 58
+        "ruhepuls": 59
       },
       {
         "datum": "2026-12-23",
@@ -42,7 +52,7 @@
         "effizienz_pct": 99.5,
         "spo2_avg": 93.0,
         "spo2_min": 84.0,
-        "ruhepuls": 55
+        "ruhepuls": 56
       },
       {
         "datum": "2026-12-21",
@@ -143,25 +153,15 @@
         "spo2_avg": 91.3,
         "spo2_min": 81.0,
         "ruhepuls": 56
-      },
-      {
-        "datum": "2026-12-03",
-        "dauer_min": 436,
-        "tief_pct": 16.3,
-        "rem_pct": 29.1,
-        "effizienz_pct": 97.1,
-        "spo2_avg": 95.4,
-        "spo2_min": 88.0,
-        "ruhepuls": 56
       }
     ],
     "gesamt": {
-      "naechte": 333,
-      "zeitraum": "2025-02-20 bis 2026-12-24",
+      "naechte": 334,
+      "zeitraum": "2025-02-20 bis 2026-12-25",
       "eff_avg_pct": 94.5,
       "tief_avg_min": 81,
       "rem_avg_min": 77,
-      "ruhepuls_avg": 56.6,
+      "ruhepuls_avg": 56.7,
       "spo2_avg": 93.0,
       "beste_rem_min": 164,
       "laengste_min": 589,
